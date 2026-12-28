@@ -1,0 +1,50 @@
+{
+  "item": {
+    "id": "979875660401",
+    "restype": "watchface",
+    "name": "KlikBand Purnama",
+    "description": "An elegant prayer times watch face for Muslims: the moon takes the shape of the Hijri day, from thin crescent to full moon (purnama in Indonesian), inside a ring that fills up on the way to the next prayer. Below it are the time, the time left, the day's five prayers, and the Hijri and Gregorian dates.\n\nIt needs the free KlikBand quick app (1.28.0 or later, also in AstroBox): the face takes its city, calculation method, Asr school and Hijri correction from there. Open KlikBand once and choose your city; until then no prayer times are shown.\n\nWorks offline. Indonesian with the Kemenag method, English otherwise. For Xiaomi Smart Band 9.\n\nCommunity watch face, not an official Xiaomi product.",
+    "preview": [
+      "preview/full.png",
+      "preview/half.png",
+      "preview/crescent.png"
+    ],
+    "icon": "icon.png",
+    "cover": "cover.jpg",
+    "author": [
+      {
+        "name": "adamshafizullah",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "icon": "github-logo",
+      "title": "KlikBand",
+      "url": "https://github.com/ashafizullah/klikband"
+    }
+  ],
+  "downloads": {
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "KlikBand-Purnama-1.0.0.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "i18n": {
+      "id": {
+        "description": "Watch face waktu sholat yang elegan: bentuk bulan mengikuti tanggal Hijriah, dari sabit tipis sampai purnama, di dalam cincin yang terisi menuju waktu sholat berikutnya. Di bawahnya ada jam, sisa waktu, jadwal lima waktu, serta tanggal Hijriah dan Masehi.\n\nPerlu aplikasi KlikBand (gratis, versi 1.28.0 atau lebih baru, ada di AstroBox): kota, metode hitung, mazhab Ashar dan koreksi Hijriah diambil dari sana. Buka KlikBand sekali dan pilih kota Anda; sebelum itu jadwal sholat belum tampil.\n\nBerjalan offline. Berbahasa Indonesia dengan metode Kemenag, selain itu berbahasa Inggris. Untuk Xiaomi Smart Band 9.\n\nWatch face buatan komunitas, bukan produk resmi Xiaomi.",
+        "preview": [
+          "preview/full.png",
+          "preview/half.png",
+          "preview/crescent.png"
+        ]
+      },
+      "zh": {
+        "description": "优雅的穆斯林礼拜时间表盘：月亮随伊斯兰历日期从细月牙变到满月（印尼语 purnama 意为满月），外圈随着下一次礼拜的临近逐渐点亮。下方显示时间、剩余时间、当天五次礼拜时间，以及伊斯兰历和公历日期。\n\n需要配合免费快应用 KlikBand（1.28.0 或更高版本，AstroBox 可下载）：城市、计算方法、晡礼学派和伊斯兰历校正均取自该应用。请先打开一次 KlikBand 并选择城市，在此之前不显示礼拜时间。\n\n完全离线。使用印尼宗教部方法时显示印尼语，其他情况显示英语。适用于小米手环 9。\n\n社区制作的表盘，非小米官方产品。"
+      }
+    }
+  }
+}
